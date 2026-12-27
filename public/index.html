@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Substation interlock</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/public/base.css"><link rel="stylesheet" href="/public/style.css">
+</head><body>
+<header><h1>Substation interlock</h1><div class="pick"><label for="which">Layout</label><select id="which"></select><button id="reset" type="button" class="quiet">Reset</button></div></header>
+<main>
+  <section class="sum"><p id="verdict" role="status"></p><p id="sub" class="hint"></p></section>
+  <div class="two">
+    <section><h2>Select a switch to operate it</h2><div id="draw" class="art"></div><p class="key"><span class="k1">Live</span><span class="k2">Dead</span><span class="k3">Earthed</span></p></section>
+    <section><h2>Prepare for repair</h2><div class="acts plan"><label for="target">Breaker</label><select id="target"></select><button id="plan" type="button">Find safe order</button></div><p id="note" class="hint" role="status"></p><ol id="steps"></ol><button id="play" type="button" class="quiet" hidden>Do next step</button></section>
+  </div>
+</main>
+<script type="module" src="/public/app.js"></script>
+</body></html>

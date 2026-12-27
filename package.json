@@ -1,0 +1,15 @@
+{
+  "name": "substation-interlock",
+  "version": "1.0.0",
+  "description": "Object-oriented model of a substation that refuses unsafe switching",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "experiments": "node scripts/experiments.js"
+  }
+}
